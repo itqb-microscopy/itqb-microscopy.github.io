@@ -5,8 +5,8 @@ BEGIN:VEVENT
 UID:20270226-ims@itqb-microscopy.github.io
 DTSTAMP:20260101T000000Z
 SUMMARY:ITQB Microscopy Symposium 2027\, Oeiras
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
+DTSTART:20270226T090000Z
+DTEND:20270226T170000Z
 LOCATION:ITQB NOVA auditorium\, Av. da República\, 2780-157 Oeiras\, Portu
  gal
 URL:https://itqb-microscopy.github.io/
